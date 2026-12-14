@@ -1,8 +1,11 @@
 name: Reggeli témaradar
 
+# Külső időzítő indítja (pl. cron-job.org), ugyanúgy, mint a hirekxet:
+#   POST https://api.github.com/repos/vede2004-glitch/temaradar/dispatches
+#   body: {"event_type": "temaradar-trigger"}
 on:
-  schedule:
-    - cron: '41 4 * * *'   # UTC: télen 5:41, nyáron 6:41 budapesti idő szerint
+  repository_dispatch:
+    types: [temaradar-trigger]
   workflow_dispatch:        # kézi indítás az Actions fülön
 
 permissions:
