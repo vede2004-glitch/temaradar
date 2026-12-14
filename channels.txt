@@ -1,0 +1,19 @@
+# Egy sor = egy csatorna: @handle vagy UC-vel kezdődő csatorna-ID. A # utáni rész megjegyzés.
+# Ha egy csatorna nem található, a reggeli üzenet alján ⚠️-val jelzi, akkor itt javítsd.
+
+# Közéleti podcastok, YouTube-műsorok
+@partizanmedia              # Partizán
+@friderikuszpodcast         # Friderikusz Podcast
+@ultrahangofficial          # Ultrahang
+@patriota.csatorna          # Patrióta
+@magyarkozony               # Magyar Közöny (handle ellenőrizendő)
+@klikktv                    # KlikkTV (handle ellenőrizendő)
+@juhi                       # Juhász Péter | Juhi (handle ellenőrizendő)
+@hetek                      # Hetek (handle ellenőrizendő)
+
+# Hírportálok, tévék YouTube-csatornái
+@telexhu                    # Telex (handle ellenőrizendő)
+@444hu                      # 444 (handle ellenőrizendő)
+@24hu                       # 24.hu (handle ellenőrizendő)
+@atvmagyarorszag            # ATV (handle ellenőrizendő)
+UCAvx9uxtvhnxNpnjutUei5A    # Hír TV
